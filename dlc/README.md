@@ -1,1 +1,1 @@
-# DLC – Développement et Logiciels Cryptographiques
+# DLC – Développement Logiciels Cryptographiques
